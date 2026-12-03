@@ -1,0 +1,32 @@
+# 인증 정보 및 로컬 연결 설정
+.env
+.env.*
+.clasp.json
+.clasprc.json
+credentials*.json
+client_secret*.json
+service-account*.json
+service_account*.json
+token*.json
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# 임시 파일 및 편집기 백업
+tmp/
+temp/
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*~
+Thumbs.db
+.DS_Store
+
+# 로그 파일
+logs/
+*.log
+*.log.*
